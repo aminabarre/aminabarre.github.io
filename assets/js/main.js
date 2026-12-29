@@ -18,6 +18,7 @@ const I={
  plus:ic('<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/>')
 };
 if(PHOTO){document.querySelector('.photo>div').innerHTML=`<img src="${PHOTO}" alt="Amina Barre">`}
+{const c=document.getElementById('cvbtn');if(c){c.href=CONTACT.linkedin;c.target='_blank';c.rel='noopener'}}
 document.getElementById('soc').innerHTML=`<a href="${CONTACT.github}" target="_blank" rel="noopener" aria-label="GitHub">${I.gh}</a><a href="${CONTACT.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${I.li}</a><a href="mailto:${CONTACT.email}" aria-label="Email">${I.mail}</a>`;
 document.getElementById('clinks').innerHTML=[[I.mail,'Email',CONTACT.email,'mailto:'+CONTACT.email],[I.wa,'WhatsApp','+'+CONTACT.whatsapp,'https://wa.me/'+CONTACT.whatsapp],[I.li,'LinkedIn','Connect with me',CONTACT.linkedin],[I.gh,'GitHub','See my code',CONTACT.github]].map(([i,t,s,h])=>`<a class="cl" href="${h}" target="_blank" rel="noopener" style="margin-bottom:10px">${i}<div><b>${t}</b><span>${s}</span></div></a>`).join('');
 
